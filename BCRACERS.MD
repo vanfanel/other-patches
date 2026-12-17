@@ -1,5 +1,3 @@
-Patches that improve games on different platforms.
-
 # BC Racers (MS-DOS) – Enhanced Controls Patch V5
 
 This patch improves keyboard and gamepad controls, allowing the entire game to be played with a modern digital controller without requiring a keyboard during gameplay.
